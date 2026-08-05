@@ -1,0 +1,199 @@
+{
+  "booking_url": "https://www.fresha.com/en-GB/a/maquillage-beauty-arima-victory-gardens-ano6tem1?pId=231247",
+  "hero": {
+    "tagline_line1": "Beauty, refined.",
+    "tagline_line2": "Confidence, unlocked.",
+    "subheading": "Lashes, brows, waxing and full glam in Arima. Book online in under a minute and discover the beauty experience you deserve.",
+    "rating": "5.0",
+    "reviews": "221+"
+  },
+  "services_intro": "Prices are in TTD and booking happens online, so there's no phone tag. Not sure what to pick? Book a consultation and we'll figure it out together.",
+  "services": [
+    {
+      "category": "Individual Lash Extensions",
+      "items": [
+        {
+          "name": "Textured Classic / Wet Lashes",
+          "price": "From TTD 375"
+        },
+        {
+          "name": "Hybrid / Volume",
+          "price": "From TTD 375"
+        },
+        {
+          "name": "Refills",
+          "price": "From TTD 150"
+        }
+      ]
+    },
+    {
+      "category": "Cluster Lashes",
+      "items": [
+        {
+          "name": "Cluster Lash Sets",
+          "price": "View menu"
+        },
+        {
+          "name": "Cluster Lash Removal",
+          "price": "TTD 30"
+        }
+      ]
+    },
+    {
+      "category": "Semi Permanent Eyebrows & Permanent Makeup",
+      "items": [
+        {
+          "name": "Semi Permanent Eyebrows",
+          "price": "View menu"
+        },
+        {
+          "name": "Boost Color (Existing Clients)",
+          "price": "TTD 1,000"
+        },
+        {
+          "name": "Permanent Makeup",
+          "price": "View menu"
+        }
+      ]
+    },
+    {
+      "category": "Makeup",
+      "items": [
+        {
+          "name": "Bridal Makeup",
+          "price": "TTD 450"
+        },
+        {
+          "name": "Soft Glam",
+          "price": "TTD 250"
+        }
+      ]
+    },
+    {
+      "category": "Waxing Services",
+      "items": [
+        {
+          "name": "Eyebrow Wax",
+          "price": "TTD 50"
+        },
+        {
+          "name": "Full Body & Hollywood Waxing",
+          "price": "View menu"
+        }
+      ]
+    },
+    {
+      "category": "Non-Invasive Treatments",
+      "items": [
+        {
+          "name": "Skin Enhancement",
+          "price": "View menu"
+        },
+        {
+          "name": "Breast Lift",
+          "price": "View menu"
+        },
+        {
+          "name": "Bess Body Package",
+          "price": "View menu"
+        },
+        {
+          "name": "Smoother Skin Package",
+          "price": "View menu"
+        },
+        {
+          "name": "Combo Deals",
+          "price": "View menu"
+        }
+      ]
+    },
+    {
+      "category": "Consultation",
+      "items": [
+        {
+          "name": "Beauty Consultation",
+          "price": "View menu"
+        },
+        {
+          "name": "Personalized Treatment Planning",
+          "price": "View menu"
+        }
+      ]
+    }
+  ],
+  "portfolio": [
+    {
+      "image": "images/portfolio-volume-lashes.jpg",
+      "label": "Volume Lashes"
+    },
+    {
+      "image": "images/portfolio-pmu-brows.jpg",
+      "label": "PMU Brows"
+    },
+    {
+      "image": "images/portfolio-eyebrow-tint.jpg",
+      "label": "Eyebrow Tint"
+    },
+    {
+      "image": "images/portfolio-waxing.jpg",
+      "label": "Waxing Services"
+    },
+    {
+      "image": "images/portfolio-individual-lashes-1.jpg",
+      "label": "Individual Lashes"
+    },
+    {
+      "image": "images/portfolio-individual-lashes-2.jpg",
+      "label": "Individual Lashes"
+    },
+    {
+      "image": "images/portfolio-individual-lashes-3.jpg",
+      "label": "Individual Lashes"
+    },
+    {
+      "image": "images/portfolio-lashes.jpg",
+      "label": "Lashes"
+    },
+    {
+      "image": "images/portfolio-eyebrow-lamination.jpg",
+      "label": "Eyebrow Lamination"
+    }
+  ],
+  "about": {
+    "heading": "Beauty that feels like",
+    "heading_accent": "you.",
+    "paragraph1": "Our studio in Victory Gardens is the kind of place where you can put your phone down and just relax. You'll leave with your lashes full, your brows right, and probably a good story or two.",
+    "paragraph2": "We do lashes, brows, waxing, makeup and non-invasive body sculpting. And we'll be honest with you: if something won't suit you, we'll say so and help you find what will. Maybe that's why more than 200 women have left us five-star reviews."
+  },
+  "hours": [
+    {
+      "day": "Monday",
+      "time": "Closed"
+    },
+    {
+      "day": "Tuesday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Friday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "time": "9:00 AM – 6:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "time": "12:00 PM – 6:00 PM"
+    }
+  ],
+  "location_note": "Victory Gardens, Dabadie, Arima, Trinidad & Tobago"
+}
