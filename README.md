@@ -1,61 +1,50 @@
-# Maquillage Beauty — Booking Website
+# Maquillage Beauty website
 
-A single-page booking site for **Maquillage Beauty** (Victory Gardens, Arima, Trinidad & Tobago).
-All booking buttons open the salon's live Fresha booking page in a new tab.
+A multi-page booking site for **Maquillage Beauty** (Victory Gardens, Arima, Trinidad & Tobago).
+Every Book button opens the salon's Fresha booking page in a new tab.
 
-## Files
+## Pages
 
-- `index.html` — the website (design + layout)
-- `content.json` — the editable content (text, prices, hours, photo links). The site loads this on every visit.
-- `.pages.yml` — configuration for the Pages CMS editing interface
-- `images/` — folder where photos uploaded through the CMS are stored
+| File | Page |
+|---|---|
+| `index.html` | Home: banner slideshow (video first, then lash and brow slides), treatments, most booked, about, hours |
+| `services.html` | Treatments & prices, in tabs by category |
+| `gallery.html` | Our work, with Lashes / Brows / Waxing filters and a full-screen photo viewer |
+| `about.html` | About the studio and what we do |
+| `contact.html` | Opening hours, map and how booking works |
+| `404.html` | Shown by GitHub Pages for any broken link |
 
-Upload **all of these** to the repository root.
+Shared files: `assets/styles.css` (all styling), `assets/site.js` (menu, slideshow, tabs, gallery, content loading), `images/` (logo, badge and portfolio photos), `content.json` (editable content), `.pages.yml` (CMS setup).
+
+Price links can open a specific tab, for example `services.html#lash`, `#brow`, `#wax`, `#makeup`, `#body`, `#cluster`, `#consult`.
+
+## Publish on GitHub Pages
+
+1. Open the repository, click **Add file → Upload files**.
+2. Drag in **everything** from this folder: the six `.html` files, `content.json`, `.pages.yml`, `README.md`, and the `assets` and `images` folders.
+3. Commit. The site updates in a minute or two. Hard-refresh (Ctrl+Shift+R) to see it.
+
+`.pages.yml` starts with a dot, so some computers hide it. Turn on "show hidden files" if you can't see it.
+
+To preview on your own computer, open `index.html` from inside this folder. The pages, photos and links all work locally. Prices, hours and text come from the built-in copy until the site is online, where `content.json` takes over.
 
 ## Let the client edit the site herself (Pages CMS, free)
 
-The site's words, prices, hours, and photos live in `content.json`, and [Pages CMS](https://pagescms.org) gives her a friendly form to edit it — no code, no Git.
+1. She creates a free account at github.com.
+2. In the repo: **Settings → Collaborators → Add people**, enter her username. She accepts the invite.
+3. She signs in at app.pagescms.org with GitHub and opens the repository.
 
-**One-time setup:**
+She'll see a **Website Content** form. Changes she saves appear on every page that shows that content:
 
-1. Your client creates a free account at [github.com](https://github.com) (just username/email/password).
-2. In your repo: **Settings → Collaborators → Add people** → enter her GitHub username. She accepts the emailed invite.
-3. She goes to [app.pagescms.org](https://app.pagescms.org), clicks **Sign in with GitHub**, and authorizes it.
-4. She opens the `maquillagebeauty` repository in Pages CMS. She'll see a **Website Content** form with sections for the hero text, services and prices, portfolio photos, about text, and opening hours.
+- Tagline and subheading (home), rating and review count (top strip on every page)
+- Services and prices (Treatments page)
+- Portfolio photos and captions (Our work page)
+- About text (home and About page)
+- Opening hours and address (home, About and Visit pages)
+- The Fresha booking link (every Book button)
 
-**Her editing routine:** change what she wants → click **Save** → the live site updates automatically within a minute or two. Photo uploads happen right in the form (the Photo field), and they're stored in the `images/` folder.
+The slideshow's lash and brow slides, "Most booked" cards and page headings are part of the design and are edited in the HTML.
 
-**What she can edit:** tagline, subheading, rating/review numbers, every service and price, portfolio photos and captions, about paragraphs, opening hours, the location note, and the Fresha booking link.
+## Hero video
 
-**What she can't break:** the design, layout, colors, video, and logo are all locked inside `index.html`, which the CMS doesn't touch.
-
-
-## Publish it free with GitHub Pages (2 minutes)
-
-1. Sign in at [github.com](https://github.com) and click **New repository** (the **+** in the top-right).
-2. Name it `maquillage-beauty` (any name works), keep it **Public**, and click **Create repository**.
-3. On the new repo page, click **uploading an existing file**, drag in `index.html` (and this `README.md` if you like), then click **Commit changes**.
-4. Go to **Settings → Pages** (left sidebar).
-5. Under **Build and deployment**, set Source to **Deploy from a branch**, choose branch **main** and folder **/ (root)**, then click **Save**.
-6. Wait about a minute, then refresh — your live link appears at the top:
-   `https://YOUR-USERNAME.github.io/maquillage-beauty/`
-
-Send that link to your client. Any time you upload a new `index.html`, the site updates automatically.
-
-## Swapping in real photos
-
-- **Portfolio:** in `index.html`, find the six `<img src="https://images.unsplash.com/...">` tags in the Portfolio section and replace each `src` with the salon's own photo (a file you upload to the repo, e.g. `src="photos/lashes-1.jpg"`, or any image URL). If an image ever fails to load, a pink gradient tile shows instead, so nothing breaks.
-- **About photo:** the large photo above the About section currently uses the salon's Fresha profile image — replace its `src` the same way.
-
-## Editing services & prices
-
-Prices live in the Services section of `index.html` as plain text — edit them directly. The Fresha booking link is defined once in the `<script>` at the bottom (`BOOKING_URL`), so changing it there updates every Book button.
-
-## Adding the hero background video
-
-The hero is pre-wired for a background video. To activate it:
-
-1. In the repo, click **Add file → Upload files** and create a folder by typing `videos/hero.mp4` as the target path when uploading your video (or upload it inside a `videos` folder).
-2. That's it — the site detects the file and plays it automatically as a muted, looping background with a dark overlay so the headline stays readable. Until the file exists, the hero keeps its clean black-and-pink look.
-
-Video tips: use MP4 (H.264), 10–20 seconds, ideally under 10 MB (GitHub caps files at 100 MB). Landscape orientation works best. A quick compress with [handbrake.fr](https://handbrake.fr) or an online compressor keeps load times snappy. The video is hidden for visitors who have "reduce motion" enabled on their device.
+The video is the first slide of the home page slideshow, full-width behind the tagline. It stays up for 10 seconds, pauses while the other slides show, and the slideshow's pause button stops it too. It plays `videos/hero.mp4` if that file exists in the repo, otherwise a stock clip. If neither loads, the brow lamination photo shows instead. To use the salon's own clip, upload it as `videos/hero.mp4` (MP4/H.264, 10 to 20 seconds, under 10 MB).
